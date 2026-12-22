@@ -1,6 +1,6 @@
 # SEC 8-K Cybersecurity Incident Disclosures
 
-Disclosures filed between **2026-12-20** and **2026-12-21**. _Generated 2026-12-21 from EDGAR full-text search for "Material Cybersecurity Incidents"._
+Disclosures filed between **2026-12-21** and **2026-12-22**. _Generated 2026-12-22 from EDGAR full-text search for "Material Cybersecurity Incidents"._
 
 **1 filing.**
 
